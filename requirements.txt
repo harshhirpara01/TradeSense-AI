@@ -1,0 +1,39 @@
+# TradeSense AI - Python Dependencies
+# Recommended Python version: 3.11 or 3.12 (best wheel compatibility for TensorFlow, XGBoost, and ta)
+
+# Core configuration & HTTP clients
+python-dotenv>=1.0.1,<2.0.0
+requests>=2.32.0,<3.0.0
+httpx>=0.27.0,<1.0.0
+
+# Data processing & technical indicators
+numpy>=1.26.4,<2.1.0
+pandas>=2.2.2,<3.0.0
+ta>=0.11.0,<0.12.0
+
+# Machine Learning & persistence
+scikit-learn>=1.5.0,<2.0.0
+xgboost>=2.1.0,<3.0.0
+joblib>=1.4.2,<2.0.0
+
+# Deep Learning (Keras is bundled with TensorFlow 2.16+)
+tensorflow>=2.16.2,<2.20.0
+
+# Backend API (FastAPI)
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.8.0,<3.0.0
+
+# Database (PostgreSQL + SQLAlchemy)
+sqlalchemy>=2.0.32,<3.0.0
+psycopg2-binary>=2.9.9,<3.0.0
+
+# Frontend Dashboard (Streamlit + Plotly)
+streamlit>=1.38.0,<2.0.0
+plotly>=5.24.0,<6.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
+
+# Optional: MetaTrader 5 integration (Windows only - uncomment if needed)
+# MetaTrader5>=5.0.45

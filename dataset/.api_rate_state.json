@@ -1,0 +1,11 @@
+{
+  "day_key": "2026-12-30",
+  "daily_count": 29,
+  "minute_timestamps": [
+    1798621765.6847,
+    1798621766.227517,
+    1798621766.975872
+  ],
+  "minute_cooldown_until": null,
+  "daily_exhausted_until": null
+}
